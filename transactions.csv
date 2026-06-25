@@ -1,0 +1,9 @@
+transactionId,productId,productName,quantitySold,totalAmount,transactionDate
+TXN-001,PRD-001,Wireless Mouse,5,149.95,2024-02-20
+TXN-002,PRD-003,Office Chair,2,399.98,2024-02-22
+TXN-003,PRD-002,USB-C Hub,3,149.97,2024-02-25
+TXN-004,PRD-004,Notebook Pack,10,125.00,2024-03-01
+TXN-005,PRD-001,Wireless Mouse,8,239.92,2024-03-05
+TXN-006,PRD-001,Wireless Mouse,3,89.97,2026-06-25
+TXN-007,PRD-003,Office Chair,2,399.98,2026-06-25
+TXN-008,PRD-006,Mechanical Keyboard,5,374.95,2026-06-25

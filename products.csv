@@ -1,0 +1,6 @@
+productId,productName,category,price,quantityInStock,addedDate
+PRD-001,Wireless Mouse,Electronics,29.99,42,2024-01-15
+PRD-002,B Type,Electronics,45.99,50,2024-01-18
+PRD-003,Office Chair,Furniture,199.99,11,2024-02-01
+PRD-005,Desk Lamp,Furniture,34.99,3,2024-02-15
+PRD-006,Mechanical Keyboard,Electronic,74.99,15,2026-06-25
